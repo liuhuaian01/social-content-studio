@@ -118,11 +118,14 @@
 
 校准：种草对照真人分享转录；品牌旁白对照 [brand-voice.md](brand-voice.md) 定稿与文案1 类成片。品牌轨另做「五条自检」与 [brand-oral-mistakes.md](brand-oral-mistakes.md) 扫同类错。
 
-## 语体分轨（防串味）
+## 发布账号 → 语体分轨（防串味）
 
-| 轨 | 像什么 | 主文件 |
-|----|--------|--------|
-| 种草聊天腔 | 博主分享，「我」 | [consumer-language.md](consumer-language.md) |
-| 品牌旁白腔 | 品牌在说，「它」；约 40s 八段 | [brand-oral.md](brand-oral.md) |
+先定账号，再定语体。详见 [account-voice.md](account-voice.md)。
 
-未确认语体时，第 2 段先问清再写终稿。
+| 发布账号（常见默认） | 语体轨 | 像什么 | 主文件 |
+|----------------------|--------|--------|--------|
+| 品牌官方号 | 品牌旁白腔 | 品牌在说，「它」；约 40s 八段 | [brand-oral.md](brand-oral.md) |
+| 个人号 | 种草聊天腔 | 博主分享，「我」 | [consumer-language.md](consumer-language.md) |
+| 店长/人设号 | 偏聊天腔 | 「我」+ 可控品牌信息 | account-voice + consumer-language |
+
+未确认**发布账号**时，第 2 段先问清再写终稿（语体可跟默认，例外须明示）。
