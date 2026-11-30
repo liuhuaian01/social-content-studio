@@ -40,3 +40,16 @@
 | `~/.workbuddy/skills/brand-oral-copy`（作者：小章鱼） | 旁白腔 vs 聊天腔；40s 八段骨架；一条一选题；收尾总纲/分条/末条；五条自检；十一条带原句的实踩错误；金太阳/羊绒纪语体与广告法；定稿 01–04 | [brand-oral.md](brand-oral.md)、[brand-oral-mistakes.md](brand-oral-mistakes.md)、[brand-voice.md](brand-voice.md)；主流程语体分轨 |
 
 **刻意保留分轨**：不把全 Skill 改成只写旁白腔；种草仍走消费者语言。共性规则（不踩友工艺、不复述画面、不编造）两边共用。
+
+## 六、发布账号维（2026-11 补缺）
+
+实操反馈：仅有语体分轨仍不够，须先问**内容发在品牌官方号还是个人号**。落地见 [account-voice.md](account-voice.md)（v1.2.0）。
+
+## 七、打动与文案水位（2026-11）
+
+- 种草=打动；产品×人；路径开放 → [why-it-moves.md](why-it-moves.md)  
+- 懂用户、禁水文、禁训人、禁默认夜 → SKILL / delivery v1.4.0  
+
+## 八、DeepSeek Harness
+
+官方发现：目录包 `skills/<name>/SKILL.md` 单层；frontmatter `name`+`description`，可选 `whenToUse`。见 [deepseek-harness skills docs](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/skills.md) 与本仓库 `agents/deepseek.md`。
