@@ -9,7 +9,12 @@
 - [material/](material/) — 材质讲解
 - [brand/](brand/) — 品牌广告 / 宣传片
 - [industry-matrix/](industry-matrix/) — 5 行业 × 3 类型案例矩阵（种草 / 解析 / 品牌）
-- 后续可加：调性美学 / 品牌故事 / 产品攻防点
+- [brand-story/](brand-story/) — 品牌故事
+- [collaboration-event/](collaboration-event/) — 联名 / 事件
+- [graphic/](graphic/) — 图文
+- [news-release/](news-release/) — 新闻稿
+- [full-pipeline/](full-pipeline/) — 全链路案例（brief→策略→公式→脚本→分镜→制作→评分）
+- 后续可加：调性美学 / 产品攻防点
 
 ## 单条案例模板
 
