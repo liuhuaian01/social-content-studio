@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.8.0"
+  version: "2.8.1"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -79,13 +79,15 @@ user-invocable: true
 
 ### 第一性原理（硬规则）
 
-写任何内容前，先回答三问，再动手：
+动笔前先回到本质：不要急着套模板 / 金句，先想清“这件事最根本要解决什么”，再决定怎么表达、怎么传递。没想清根本问题前，不写终稿。
 
-1. 到底要解决什么问题（用户为什么需要这条内容）？
-2. 要表达什么（一句话主线 / 主张）？
-3. 要传递什么（观众带走哪一句 / 哪个行动）？
+常用切入（示例，不是唯一答案）：
 
-三问答不清 → 先回去对齐，不写终稿。写完后回到三问自查，偏了就砍掉；详细怎么想见 [why-it-moves.md](why-it-moves.md)。
+- 到底要解决什么问题？
+- 要表达什么？
+- 要传递什么？
+
+也可以换成“用户为什么在意这件事”“如果没有这条内容会怎样”等问法。原则是抓住本质，再落表达；偏了就回本质重想。详见 [why-it-moves.md](why-it-moves.md)。
 
 ### 产品 × 人 · 怎么想（硬规则）
 
