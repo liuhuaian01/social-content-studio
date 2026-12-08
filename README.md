@@ -1,7 +1,7 @@
-# social-product-video
+# social-content-studio
 
 <p align="center">
-  <img src="assets/icon.png" width="128" height="128" alt="social-product-video icon" />
+  <img src="assets/icon.png" width="128" height="128" alt="social-content-studio icon" />
 </p>
 
 <p align="center">
@@ -39,24 +39,24 @@
 
 ```bash
 # DeepSeek Harness（项目级推荐）
-git clone https://github.com/liuhuaian01/social-product-video.git .dsh/skills/social-product-video
+git clone https://github.com/liuhuaian01/social-content-studio.git .dsh/skills/social-content-studio
 
 # 通用 CLI
-npx skills add liuhuaian01/social-product-video -g -y
+npx skills add liuhuaian01/social-content-studio -g -y
 ```
 
-也支持放到 `.agents/skills/social-product-video/`、`~/.workbuddy/skills/`、`~/.claude/skills/`，或从 Cursor Agent Store 安装。
+也支持放到 `.agents/skills/social-content-studio/`、`~/.workbuddy/skills/`、`~/.claude/skills/`，或从 Cursor Agent Store 安装。
 
 ### 使用
 
-- 「用 social-product-video 写一条抖音种草，发品牌号」
+- 「用 social-content-studio 写一条抖音种草，发品牌号」
 - 「先确认账号和打动路径，再写五条选题」
-- 「/social-product-video」+ 产品 FAB
+- 「/social-content-studio」+ 产品 FAB
 
 ## 目录结构
 
 ```text
-social-product-video/
+social-content-studio/
 ├── SKILL.md            # 入口 + 九段 SOP + 硬规则
 ├── scope.md            # 覆盖领域 / 内容类型 / 能力边界
 ├── industries/         # 行业卡

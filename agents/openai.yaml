@@ -4,6 +4,6 @@ interface:
   icon_small: "./assets/icon-small.svg"
   icon_large: "./assets/icon.png"
   brand_color: "#E8A04A"
-  default_prompt: "用 $social-product-video 按 SOP 写脚本：先确认片型、语体（种草聊天腔或品牌旁白腔）与资料是否齐全。"
+  default_prompt: "用 $social-content-studio 按 SOP 写脚本：先确认片型、语体（种草聊天腔或品牌旁白腔）与资料是否齐全。"
 policy:
   allow_implicit_invocation: true

@@ -1,5 +1,5 @@
 ---
-name: social-product-video
+name: social-content-studio
 description: >-
   专业的社交媒体内容营销 Skill：不同行业、不同内容类型、不同营销场景，一个 Skill 搞定。
   面向家居家纺、时尚服装、奢侈品、数码科技、互联网、护肤洗护、快消等行业；
