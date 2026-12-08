@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.34.0] — 2026-12-08
+
+### 投放素材规格与排期
+
+- 新增 `templates/media-spec-schedule.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.33.0] — 2026-12-08
 
 ### 达人筛选与投放预算

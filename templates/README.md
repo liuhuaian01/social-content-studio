@@ -20,3 +20,4 @@
 - [kol-brief.md](kol-brief.md) — 达人合作内容
 - [kol-selection-budget.md](kol-selection-budget.md) — 达人筛选与投放预算
 - [campaign-joint.md](campaign-joint.md) — 品牌联合投放
+- [media-spec-schedule.md](media-spec-schedule.md) — 投放素材规格与排期
