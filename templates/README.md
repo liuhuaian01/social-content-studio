@@ -41,3 +41,4 @@
 - [customer-service-dashboard.md](customer-service-dashboard.md) — 客服数据看板
 - [customer-service-sla-escalation.md](customer-service-sla-escalation.md) — 客服 SLA 与升级路径
 - [customer-service-journey-blueprint.md](customer-service-journey-blueprint.md) — 客服服务流程蓝图
+- [customer-service-automation-triggers.md](customer-service-automation-triggers.md) — 客服流程自动化触发清单
