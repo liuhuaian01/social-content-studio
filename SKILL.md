@@ -239,7 +239,7 @@ SOP、任务包编号（T1–T8）、完整项目卡、调研推演、验收勾�
 ```
 任务包:
 - [ ] T1 产品调研卡（卖点/场景/痛点/证据/禁忌；调性片加主张与开发故事素材）
-- [ ] T2 片型话术边界（广告 / 口播种草 / 材质讲解 / 调性美学）
+- [ ] T2 片型话术边界（按 formats/ 家族）
 - [ ] T3 卖点翻译表（种草→消费者语言；调性→主张/场景契合表）
 - [ ] T4 Hook 双件套 + 前 3 秒 + 完播节奏（调性片可画面主导）
 - [ ] T5 口播全文 或 疏朗旁白（按片型）
@@ -419,7 +419,7 @@ Hook **必须两件套**：
 - [templates/README.md](templates/README.md) — 交付模板（脚本 / 种草 / 解析 / 图文 / 新闻稿）
 - [thinking/README.md](thinking/README.md) — 思维工具（品牌 / 产品 / 受众 / 内容策略）
 - [formulas/README.md](formulas/README.md) — 经验公式（品牌故事 / 攻防 / 解析 / 联名 / 图文 / 新闻稿）
-- [why-it-moves.md](why-it-moves.md) — **种草/打动 · 思维方式与七问**（先于写稿）
+- [why-it-moves.md](why-it-moves.md) — **种草/打动 · 思维方式与开放清单**（先于写稿）
 - [account-voice.md](account-voice.md) — **发布账号 × 表达方式**（先于语体）
 - [sop-checklist.md](sop-checklist.md) — 九段细项速查清单（可复制）
 - [consumer-language.md](consumer-language.md) — 卖点翻译与种草雷区（聊天腔）
@@ -430,7 +430,7 @@ Hook **必须两件套**：
 - [hooks-and-retention.md](hooks-and-retention.md) — Hook、旁白×镜头与完播结构
 - [viral-formulas.md](viral-formulas.md) — 爆款三拍、承诺兑现、反差钩子、数据水位
 - [references-external.md](references-external.md) — 外部调研与取舍
-- [platforms.md](platforms.md) — 抖音 / 小红书 / 视频号差异
+- [platforms.md](platforms.md) — 国内 + 海外平台差异
 - [examples.md](examples.md) — 广告 / 种草 / 材质 / 调性对照示例
 - [cases/README.md](cases/README.md) — 结构化案例库（按片型，含模板与通用经验）
 - [delivery.md](delivery.md) — 对外交付 vs 对内过程

@@ -1,6 +1,6 @@
 # 品牌产品口播（旁白腔）
 
-吸收自 WorkBuddy Skill `brand-oral-copy`（作者：小章鱼；实操被否后沉淀）。与「种草聊天腔」**分轨**。
+吸收自 WorkBuddy Skill `brand-oral-copy`（作者：某开发者；实操被否后沉淀）。与「种草聊天腔」**分轨**。
 
 **更上游**：先确认 [account-voice.md](account-voice.md) 的**发布账号**。本文件默认服务 **品牌官方号**（或用户明示「就要品牌旁白腔」）。
 
