@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.37.0] — 2026-12-08
+
+### 内容安全与版权风险清单
+
+- 新增 `templates/content-safety-copyright.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.36.0] — 2026-12-08
 
 ### 内容权限与素材授权清单

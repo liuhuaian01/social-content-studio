@@ -22,3 +22,4 @@
 - [campaign-joint.md](campaign-joint.md) — 品牌联合投放
 - [media-spec-schedule.md](media-spec-schedule.md) — 投放素材规格与排期
 - [asset-rights.md](asset-rights.md) — 内容权限与素材授权
+- [content-safety-copyright.md](content-safety-copyright.md) — 内容安全与版权风险
