@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.45.0] — 2026-12-08
+
+### 舆情知识库与问答机器人话术
+
+- 新增 `templates/sentiment-knowledge-base.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.44.0] — 2026-12-08
 
 ### 舆情复盘与话术更新机制
