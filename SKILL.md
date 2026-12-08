@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "1.9.0"
+  version: "2.0.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -39,6 +39,12 @@ user-invocable: true
 ### 质量门（硬规则）
 
 对外交付前必须过三道检查（默认只对内）：[de-ai.md](quality/de-ai.md) 去 AI 味 → [scorecard.md](quality/scorecard.md) 评分过阈值 → [compliance.md](quality/compliance.md) 合规扫描。任一项不过 → 回对应段修改，不交付。
+
+### 平台与语言（硬规则）
+
+- 国内平台（抖音 / 小红书 / 视频号）→ 中文；海外平台（TikTok / Instagram / YouTube Shorts）→ 英文。
+- 不强制双语对照；用户要双语时再出对照版。
+- 平台差异与海外合规见 [platforms.md](platforms.md)。
 
 ### 发布账号先定（硬规则）
 

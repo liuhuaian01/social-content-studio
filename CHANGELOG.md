@@ -8,6 +8,15 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.0.0] — 2026-12-08
+
+### 海外平台
+
+- `platforms.md` 扩展 TikTok / Instagram / YouTube Shorts
+- 平台自动切换：国内中文，海外英文，不强制双语
+- 海外合规：FTC / ASA、绝对化、功效声明
+- 英文去 AI 味并入 `quality/de-ai.md`
+
 ## [1.9.0] — 2026-12-08
 
 ### 案例矩阵与迭代
