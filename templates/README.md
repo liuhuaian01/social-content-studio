@@ -49,3 +49,4 @@
 - [customer-service-automation-privacy-compliance.md](customer-service-automation-privacy-compliance.md) — 客服自动化隐私合规清单
 - [customer-service-data-subject-request.md](customer-service-data-subject-request.md) — 客服自动化数据主体请求处理
 - [customer-service-third-party-data.md](customer-service-third-party-data.md) — 客服自动化第三方数据处理
+- [customer-service-data-breach-response.md](customer-service-data-breach-response.md) — 客服自动化数据泄露响应
