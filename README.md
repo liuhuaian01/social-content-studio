@@ -4,108 +4,72 @@
   <img src="assets/icon.png" width="128" height="128" alt="social-product-video icon" />
 </p>
 
-面向抖音、小红书、视频号等平台的**多行业社交媒体内容营销** Agent Skill：覆盖品牌 / 产品 / 解析 / 口播 / 图文 / 文章 / 新闻稿，产出可拍可念的文案、口播、脚本与制作脚本。完整覆盖见 [scope.md](scope.md)。
+<p align="center">
+  <strong>社媒内容视频营销 Skill</strong><br />
+  从品牌主张到产品种草、从设计解析到发布文案，一次性产出“可拍、可念、可发”的内容。
+</p>
 
-**版本：** `1.5.0`（见 `CHANGELOG.md`） · **开发者：** 刘淮安  
+面向抖音、小红书、视频号等平台，为品牌与产品团队提供从策划、文案、口播、脚本到制作脚本的一站式内容能力，覆盖视频与图文、文章、新闻稿。
 
-**兼容：** Cursor · WorkBuddy · Claude Code · Codex · **DeepSeek Harness**（`.dsh/skills` / `.agents/skills`）
-
-先定**发布账号**，再定语体；种草强调**产品与人结合**打动对方（路径不唯一）；禁水文、禁训人、禁无脑「床品=夜」。过程对内，交付对外。
-
-## 覆盖
-
-- **行业**：家居家纺 / 时尚服装 / 奢侈品 / 数码科技 / 互联网 / 护肤洗护 / 快消 / 功能性服装家纺。见 [industries/](industries/)。
-- **内容类型**：品牌族 / 产品族 / 解析族 / 口播族 + 图文 / 文章 / 新闻稿。见 [formats/](formats/)。
-- **交付模板**：脚本 / 种草 / 解析 / 图文 / 新闻稿。见 [templates/](templates/)。
-- **案例库**：按片型拆解的可复用案例。见 [cases/](cases/)。
+**版本：** `1.5.0` · **许可：** MIT · **兼容：** Cursor · WorkBuddy · Claude Code · Codex · DeepSeek Harness
 
 ---
 
-## 片型
+## 它能做什么
 
-| 片型 | 说明 |
+- 文案策划与撰写：品牌主张、种草文案、产品解析、口播稿、旁白。
+- 视频脚本与分镜：镜头、景别、运镜、空镜、人物调度。
+- 制作脚本：机位、灯光、字幕、转场、特效、声音、交付规格。
+- 平台适配：抖音 / 小红书 / 视频号的标题、封面、话题、时长。
+- 合规与脱敏：广告法、行业敏感词、公司 / 产品 / 人名脱敏。
+
+## 覆盖
+
+| 维度 | 内容 |
 |------|------|
-| 广告宣传片 | 品牌调性、卖点与 CTA |
-| 口播种草 | 聊天腔；1–2 卖点讲透 |
-| 材质讲解 | 单材质深挖 |
-| 调性美学片 | 主张 / 空镜 / 模特 |
-| 品牌旁白口播 | 旁白腔；可八段骨架 |
+| 行业 | 家居家纺 / 时尚服装 / 奢侈品 / 数码科技 / 互联网 / 护肤洗护 / 快消 / 功能性服装家纺 |
+| 视频类型 | 品牌宣传片、故事片、创意短片、联名事件、产品宣传、介绍、攻防点、种草 |
+| 解析类型 | 设计理念、设计风格、色彩、材质、美学 |
+| 图文 / 文章 | 社媒图文、详情页、海报、标题封面、品牌新闻稿、深度文章 |
+| 交付模板 | 脚本、制作脚本、种草、解析、图文、新闻稿 |
 
-## 目录
+## 快速开始
 
-```
-social-product-video/
-├── SKILL.md
-├── scope.md               # 行业 / 内容类型 / 能力边界
-├── CHANGELOG.md
-├── agents/
-│   ├── openai.yaml
-│   └── deepseek.md          # DeepSeek Harness 安装说明
-├── assets/
-│   ├── icon.png
-│   └── icon-small.svg
-├── industries/              # 行业卡
-├── formats/                 # 类型卡
-├── templates/               # 交付模板
-├── cases/                   # 结构化案例库
-│   └── product-style-preview/
-├── why-it-moves.md          # 种草/打动 · 怎么想（开放，非唯一模板）
-├── account-voice.md
-├── brand-oral.md
-├── brand-oral-mistakes.md
-├── brand-voice.md
-├── consumer-language.md
-├── delivery.md
-├── hooks-and-retention.md
-├── viral-formulas.md
-├── tonal-aesthetic.md
-├── platforms.md
-├── examples.md
-├── sop-checklist.md
-├── references-external.md
-└── README.md
-```
-
-## 安装
-
-### DeepSeek Harness
-
-项目级（推荐）：
+### 安装
 
 ```bash
+# DeepSeek Harness（项目级推荐）
 git clone https://github.com/liuhuaian01/social-product-video.git .dsh/skills/social-product-video
-```
 
-或放到 `.agents/skills/social-product-video/`。须为**单层**目录包（直接含 `SKILL.md`）。详见 `agents/deepseek.md`。
-
-### WorkBuddy
-
-```
-请安装这个 Skill：
-https://github.com/liuhuaian01/social-product-video
-```
-
-### 通用 CLI
-
-```bash
+# 通用 CLI
 npx skills add liuhuaian01/social-product-video -g -y
 ```
 
-### 手动路径
+也支持放到 `.agents/skills/social-product-video/`、`~/.workbuddy/skills/`、`~/.claude/skills/`，或从 Cursor Agent Store 安装。
 
-| 平台 | 路径 |
-|------|------|
-| DeepSeek Harness | `.dsh/skills/social-product-video/` 或 `.agents/skills/…` |
-| WorkBuddy | `~/.workbuddy/skills/social-product-video/` |
-| Claude Code | `~/.claude/skills/social-product-video/` |
-| Cursor | Agent Store / `.agents/skills/` / `.cursor/skills/` |
-
-## 使用
+### 使用
 
 - 「用 social-product-video 写一条抖音种草，发品牌号」
 - 「先确认账号和打动路径，再写五条选题」
 - 「/social-product-video」+ 产品 FAB
 
+## 目录结构
+
+```text
+social-product-video/
+├── SKILL.md            # 入口 + 九段 SOP + 硬规则
+├── scope.md            # 覆盖领域 / 内容类型 / 能力边界
+├── industries/         # 行业卡
+├── formats/            # 类型卡
+├── templates/          # 交付模板
+├── cases/              # 结构化案例库
+├── why-it-moves.md     # 种草 / 打动 · 思维方式
+├── brand-oral.md       # 品牌旁白口播
+├── brand-voice.md      # 品牌语体与口径
+├── ...                 # 其余参考文件
+└── README.md
+```
+
 ## 许可
 
-开发者：刘淮安。使用时请遵守平台与广告合规要求。
+MIT License。使用时请遵守各平台规则与广告合规要求。
