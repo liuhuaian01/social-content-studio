@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.9.0"
+  version: "2.9.1"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -96,9 +96,9 @@ user-invocable: true
 1. 市场：在什么赛道、什么竞争格局，跟谁比。
 2. 人群：谁买、谁用、谁影响决策。
 3. 痛点：没它之前，用户具体烦在哪。
-4. 场景：什么时间、什么地点、什么状态会想起它。
+4. 使用场景：什么时间、什么地点、什么状态会用到它。
 
-四点清楚后，再定卖点、主张和话术；不要跳过这些直接写文案。见 [thinking/product-marketing.md](thinking/product-marketing.md)、[thinking/audience-insight.md](thinking/audience-insight.md)。
+这四点清楚后，文案和策划会更精准、更打动人、更易引发共鸣；再据此定卖点、主张和话术，不要跳过这些直接写文案。见 [thinking/product-marketing.md](thinking/product-marketing.md)、[thinking/audience-insight.md](thinking/audience-insight.md)。
 
 ### 产品 × 人 · 怎么想（硬规则）
 
