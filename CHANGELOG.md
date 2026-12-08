@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.47.0] — 2026-12-08
+
+### 客服质量评分卡
+
+- 新增 `templates/customer-service-scorecard.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.46.0] — 2026-12-08
 
 ### 客服培训与质检清单
