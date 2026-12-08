@@ -8,6 +8,14 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.18.0] — 2026-12-08
+
+### 多语言母语复核样例
+
+- 新增日语、韩语床品广告 transcreation 案例
+- 新增 `cases/localization/README.md` 与母语复核模板
+- `scope` 路线图更新，下一步聚焦平台爆款新样本与细分场景案例
+
 ## [2.17.0] — 2026-12-08
 
 ### 真实案例核验与索引
