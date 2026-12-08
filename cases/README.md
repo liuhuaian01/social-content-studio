@@ -18,6 +18,7 @@
 - [full-pipeline/](full-pipeline/) — 全链路案例（brief→策略→公式→脚本→分镜→制作→评分）
 - [deep-topic/](deep-topic/) — 深度选题长内容
 - [localization/](localization/) — 多语言本地化改写
+- [private-domain/](private-domain/) — 私域 / 会员内容
 - [real-world/](real-world/) — 真实公开案例（已脱敏，附来源核验）
 - [platform-viral/](platform-viral/) — 平台爆款案例（抖音 / 小红书 / TikTok / Instagram）
 
