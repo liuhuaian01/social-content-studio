@@ -8,6 +8,14 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.22.0] — 2026-12-08
+
+### 私域模板与旅行场景案例
+
+- 新增 `templates/private-domain.md`：私域 / 会员内容模板
+- 新增 `cases/industry-matrix/skincare-beauty-travel.md`：旅行便携场景案例
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.21.0] — 2026-12-08
 
 ### 行业细分场景案例与直播复盘模板
