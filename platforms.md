@@ -6,6 +6,8 @@
 
 海外多语言改写见 [localization.md](localization.md)。
 
+官方发布工具与 API 参考见 [platform-tools.md](platform-tools.md)。
+
 ## 国内平台
 
 | | 抖音 | 小红书 | 视频号 |

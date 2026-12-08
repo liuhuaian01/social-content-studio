@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.35.0] — 2026-12-08
+
+### 平台官方工具与 API 参考
+
+- 新增 `platform-tools.md`
+- `platforms`、`SKILL` 增加入口
+
 ## [2.34.1] — 2026-12-08
 
 ### 排期自动化说明

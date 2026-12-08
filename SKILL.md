@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.34.1"
+  version: "2.35.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -493,6 +493,7 @@ Hook **必须两件套**：
 - [viral-formulas.md](viral-formulas.md) — 爆款三拍、承诺兑现、反差钩子、数据水位
 - [references-external.md](references-external.md) — 外部调研与取舍
 - [platforms.md](platforms.md) — 国内 + 海外平台差异
+- [platform-tools.md](platform-tools.md) — 平台官方发布工具 / API 参考
 - [localization.md](localization.md) — 海外多语言改写与合规
 - [examples.md](examples.md) — 广告 / 种草 / 材质 / 调性对照示例
 - [cases/README.md](cases/README.md) — 结构化案例库（按片型，含模板与通用经验）
