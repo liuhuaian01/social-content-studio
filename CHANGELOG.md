@@ -8,6 +8,14 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.19.0] — 2026-12-08
+
+### 平台爆款覆盖到六平台
+
+- 新增 `cases/platform-viral/06-youtube-shorts-howto.md`
+- 平台案例覆盖抖音 / 小红书 / TikTok / Instagram / YouTube Shorts
+- `scope` 路线图更新，下一步补直播切片等细分类型
+
 ## [2.18.0] — 2026-12-08
 
 ### 多语言母语复核样例
