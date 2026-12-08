@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.28.0] — 2026-12-08
+
+### 视频号平台案例
+
+- 新增 `cases/platform-viral/08-wechat-video-account.md`
+- 平台案例覆盖国内抖音 / 小红书 / 视频号
+
 ## [2.27.0] — 2026-12-08
 
 ### 联名 / 事件案例

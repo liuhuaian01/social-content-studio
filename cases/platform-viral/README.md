@@ -1,6 +1,6 @@
 # 平台爆款案例
 
-> 收录抖音、小红书、TikTok、Instagram 的公开爆款案例。所有数字为公开报道口径，未经品牌官方核验；只拆方法，不复制内容。
+> 收录抖音、小红书、视频号、TikTok、Instagram、YouTube Shorts 的公开爆款案例。所有数字为公开报道口径，未经品牌官方核验；只拆方法，不复制内容。
 
 ## 案例索引
 
@@ -11,6 +11,7 @@
 - [05-instagram-community.md](05-instagram-community.md) — Instagram 社区共创
 - [06-youtube-shorts-howto.md](06-youtube-shorts-howto.md) — YouTube Shorts 教程型结构
 - [07-live-stream-clip.md](07-live-stream-clip.md) — 直播切片结构
+- [08-wechat-video-account.md](08-wechat-video-account.md) — 视频号信任型结构
 
 ## 使用要点
 
