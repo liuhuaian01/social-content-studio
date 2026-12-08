@@ -381,6 +381,7 @@ Hook **必须两件套**：
 ## 附加资源
 
 - [scope.md](scope.md) — 行业 / 内容类型 / 能力覆盖边界（先读）
+- [industries/README.md](industries/README.md) — 行业卡（术语、敏感词、常见打法）
 - [why-it-moves.md](why-it-moves.md) — **种草/打动 · 思维方式与七问**（先于写稿）
 - [account-voice.md](account-voice.md) — **发布账号 × 表达方式**（先于语体）
 - [sop-checklist.md](sop-checklist.md) — 九段细项速查清单（可复制）
