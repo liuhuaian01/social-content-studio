@@ -8,6 +8,14 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.10.0] — 2026-12-08
+
+### 深度选题
+
+- 新增 `formulas/deep-topic.md`：多种切入路径，先定结论再定结构
+- 明确“现象切入 + 时间线”只是其中一种，不写死
+- `content-strategy` 增加深度选题入口
+
 ## [2.9.1] — 2026-12-08
 
 ### 修正
