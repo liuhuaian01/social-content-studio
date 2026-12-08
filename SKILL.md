@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.6.0"
+  version: "2.7.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -30,6 +30,15 @@ user-invocable: true
 
 禁止跳过 SOP 直接写稿；不得臆造参数、功效或评价。覆盖边界见 [scope.md](scope.md)，安装与说明见 [README.md](README.md)。
 
+### 执行逻辑总览（先记这条主线）
+
+沟通澄清 → 理解需求 → 创建项目 → 拆解任务 → 分步执行 → 质量门 → 交付；用户不满意 → 快速跟进改稿 → 复验 → 再交付。
+
+- 不清楚就问：需求不明必问、缺资料必催，优先给选择题。
+- 不猜不编：资料不足标假设，不臆造参数 / 功效 / 评价。
+- 过程对内、交付对外：终稿只给可拍可念的成品。
+- 不满意就改：先确认问题，回对应任务包只改对应段，全篇同尺扫描，改完复验再交。
+
 ### 版本与更新（硬规则）
 
 - 版本写在 `VERSION` 与 `metadata.version`；发版同步 `CHANGELOG.md` 与 Git tag（如 `v1.5.0`）。
@@ -39,6 +48,16 @@ user-invocable: true
 ### 质量门（硬规则）
 
 对外交付前必须过三道检查（默认只对内）：[de-ai.md](quality/de-ai.md) 去 AI 味 → [scorecard.md](quality/scorecard.md) 评分过阈值 → [compliance.md](quality/compliance.md) 合规扫描。任一项不过 → 回对应段修改，不交付。
+
+### 改稿与快速跟进（硬规则）
+
+用户说不满意时，不要解释、不要整篇重写，按下面走：
+
+1. 先复述确认：用一句“你是指 XXX 这部分不行，对吗？”确保改对地方。
+2. 归类定位：把问题映射到对应维度 / 任务包（Hook / 语体 / 结构 / 卖点 / 事实 / 合规 / 平台）。
+3. 只改被点的那一类，并全篇同尺扫描同类问题。
+4. 改完跑质量门复验，再快速回传新版。
+5. 把这次反馈沉淀进 cases/ 或 brand-oral-mistakes，避免下次再犯。
 
 ### 平台与语言（硬规则）
 
