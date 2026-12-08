@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.49.0] — 2026-12-08
+
+### 客服运营周报
+
+- 新增 `templates/customer-service-weekly-report.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.48.0] — 2026-12-08
 
 ### 客服质检抽样与复盘

@@ -34,3 +34,4 @@
 - [customer-service-training-qa.md](customer-service-training-qa.md) — 客服培训与质检清单
 - [customer-service-scorecard.md](customer-service-scorecard.md) — 客服质量评分卡
 - [customer-service-sampling-review.md](customer-service-sampling-review.md) — 客服质检抽样与复盘
+- [customer-service-weekly-report.md](customer-service-weekly-report.md) — 客服运营周报
