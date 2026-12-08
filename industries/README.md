@@ -30,9 +30,6 @@
 - [digital-tech.md](digital-tech.md) — 数码 / 科技
 - [skincare-beauty.md](skincare-beauty.md) — 护肤洗护
 - [fmcg.md](fmcg.md) — 快消
-
-## 待补充行业
-
-- 奢侈品
-- 互联网
-- 功能性服装 / 家纺
+- [luxury.md](luxury.md) — 奢侈品
+- [internet.md](internet.md) — 互联网
+- [functional-textile.md](functional-textile.md) — 功能性服装 / 家纺
