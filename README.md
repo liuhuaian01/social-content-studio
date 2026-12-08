@@ -47,6 +47,29 @@ npx skills add liuhuaian01/social-content-studio -g -y
 
 也支持放到 `.agents/skills/social-content-studio/`、`~/.workbuddy/skills/`、`~/.claude/skills/`，或从 Cursor Agent Store 安装。
 
+### 更新
+
+已安装同名 Skill 时，优先“原地更新”，不要重复安装出新目录：
+
+```bash
+# 通过 skills CLI 安装的
+npx skills update social-content-studio
+
+# 通过 git clone 安装的
+cd <你的 skill 目录>/social-content-studio && git pull
+```
+
+- 手动安装：覆盖**同一个** `social-content-studio/` 目录，不要新建版本目录。
+- WorkBuddy：让它“更新已安装的 social-content-studio”，不要重新安装。
+- 如果你之前装的是旧名 `social-product-video/`，先删除旧目录，再安装 / 更新为 `social-content-studio`，避免两个版本并存。
+
+### 版本检查
+
+版本写在 `VERSION` 与 `SKILL.md` 的 `metadata.version`；每次发版同步 `CHANGELOG.md` 并打 Git tag（如 `v1.5.0`）。
+
+- 想知道有没有新版：运行 `npx skills update social-content-studio` 检查并更新，或对比 GitHub 最新 tag 与本机 `VERSION`。
+- 更新后对照 [CHANGELOG.md](CHANGELOG.md) 看变更。
+
 ### 使用
 
 - 「用 social-content-studio 写一条抖音种草，发品牌号」

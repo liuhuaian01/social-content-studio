@@ -1,6 +1,6 @@
 interface:
-  display_name: "社媒产品视频"
-  short_description: "种草/调性片/品牌旁白脚本"
+  display_name: "社媒内容营销"
+  short_description: "品牌/产品/解析/口播种草 + 图文新闻稿"
   icon_small: "./assets/icon-small.svg"
   icon_large: "./assets/icon.png"
   brand_color: "#E8A04A"

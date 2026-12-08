@@ -30,6 +30,12 @@ user-invocable: true
 
 禁止跳过 SOP 直接写稿；不得臆造参数、功效或评价。覆盖边界见 [scope.md](scope.md)，安装与说明见 [README.md](README.md)。
 
+### 版本与更新（硬规则）
+
+- 版本写在 `VERSION` 与 `metadata.version`；发版同步 `CHANGELOG.md` 与 Git tag（如 `v1.5.0`）。
+- 用户问“有没有新版”时：对比 GitHub 最新 tag 与本地版本，提示用 `npx skills update social-content-studio` 或 `git pull` 原地更新。
+- 禁止重复安装出新目录；旧名 `social-product-video` 的目录应先删除再迁移。
+
 ### 发布账号先定（硬规则）
 
 内容发在**品牌官方号**还是**个人号**（达人/主理人等），决定「谁在说话」，表达方式必须跟着变——这比片型更上游。  
