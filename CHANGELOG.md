@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.67.0] — 2026-12-08
+
+### 客服灾备与多活
+
+- 新增 `templates/customer-service-disaster-recovery.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.66.0] — 2026-12-08
 
 ### 客服业务连续性计划
