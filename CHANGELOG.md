@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.29.0] — 2026-12-08
+
+### 电商详情页与线下活动模板
+
+- 新增 `templates/ecommerce-detail.md` 与 `templates/offline-event.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.28.0] — 2026-12-08
 
 ### 视频号平台案例

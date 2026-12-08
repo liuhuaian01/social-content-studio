@@ -12,3 +12,5 @@
 - [news-release.md](news-release.md) — 品牌短新闻稿 / 产品发布稿
 - [live-stream-review.md](live-stream-review.md) — 店铺直播复盘
 - [private-domain.md](private-domain.md) — 私域 / 会员内容
+- [ecommerce-detail.md](ecommerce-detail.md) — 电商详情页
+- [offline-event.md](offline-event.md) — 线下活动传播
