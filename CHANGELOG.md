@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.32.0] — 2026-12-08
+
+### 达人合作与品牌联合投放模板
+
+- 新增 `templates/kol-brief.md` 与 `templates/campaign-joint.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.31.0] — 2026-12-08
 
 ### 内容归因模板与公开案例复核台账

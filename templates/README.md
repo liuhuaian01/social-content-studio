@@ -17,3 +17,5 @@
 - [offline-event.md](offline-event.md) — 线下活动传播
 - [offline-event-review.md](offline-event-review.md) — 线下活动复盘
 - [content-attribution.md](content-attribution.md) — 内容归因与复盘统一模板
+- [kol-brief.md](kol-brief.md) — 达人合作内容
+- [campaign-joint.md](campaign-joint.md) — 品牌联合投放
