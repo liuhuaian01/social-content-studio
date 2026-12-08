@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.27.0] — 2026-12-08
+
+### 联名 / 事件案例
+
+- 新增 `cases/collaboration-event/02-artist-collab.md` 与 `cases/collaboration-event/README.md`
+- `scope` 路线图同步
+
 ## [2.26.0] — 2026-12-08
 
 ### 开源共建规范
