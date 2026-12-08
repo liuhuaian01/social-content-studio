@@ -9,6 +9,8 @@
 - [material/](material/) — 材质讲解
 - [brand/](brand/) — 品牌广告 / 宣传片
 - [industry-matrix/](industry-matrix/) — 8 行业 × 3 类型案例矩阵（种草 / 解析 / 品牌）
+- [tonal-aesthetic/](tonal-aesthetic/) — 调性美学片
+- [attack-defense/](attack-defense/) — 产品攻防点
 - [brand-story/](brand-story/) — 品牌故事
 - [collaboration-event/](collaboration-event/) — 联名 / 事件
 - [graphic/](graphic/) — 图文
@@ -16,7 +18,7 @@
 - [full-pipeline/](full-pipeline/) — 全链路案例（brief→策略→公式→脚本→分镜→制作→评分）
 - [real-world/](real-world/) — 真实公开案例（已脱敏，附来源核验）
 - [platform-viral/](platform-viral/) — 平台爆款案例（抖音 / 小红书 / TikTok / Instagram）
-- 后续可加：调性美学 / 产品攻防点
+- 后续可加：深度选题 / 多语言本地化案例
 
 ## 单条案例模板
 

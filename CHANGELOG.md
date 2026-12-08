@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.15.0] — 2026-12-08
+
+### 案例库补全调性美学与产品攻防
+
+- 新增 `cases/tonal-aesthetic/01-calm-home.md` 与 `cases/attack-defense/01-wool-not-itchy.md`
+- `cases/README` 与 `scope` 路线图同步，下一步聚焦深度选题 / 多语言案例
+
 ## [2.14.0] — 2026-12-08
 
 ### 海外本地化与多语言
