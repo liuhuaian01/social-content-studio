@@ -39,3 +39,4 @@
 - [customer-service-knowledge-governance.md](customer-service-knowledge-governance.md) — 客服知识库权限与版本管理
 - [customer-service-data-dictionary.md](customer-service-data-dictionary.md) — 客服知识库数据词典
 - [customer-service-dashboard.md](customer-service-dashboard.md) — 客服数据看板
+- [customer-service-sla-escalation.md](customer-service-sla-escalation.md) — 客服 SLA 与升级路径
