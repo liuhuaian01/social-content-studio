@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.57.0] — 2026-12-08
+
+### 客服自动化测试用例
+
+- 新增 `templates/customer-service-automation-test-cases.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.56.0] — 2026-12-08
 
 ### 客服流程自动化触发清单
