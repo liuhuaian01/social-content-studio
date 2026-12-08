@@ -10,3 +10,4 @@
 - [analysis.md](analysis.md) — 产品解析（设计理念 / 设计风格 / 色彩 / 材质 / 美学）
 - [graphic.md](graphic.md) — 社媒图文 / 发布文案
 - [news-release.md](news-release.md) — 品牌短新闻稿 / 产品发布稿
+- [live-stream-review.md](live-stream-review.md) — 店铺直播复盘
