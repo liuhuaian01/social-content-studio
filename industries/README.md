@@ -2,6 +2,8 @@
 
 > 行业卡解决“这个行业该说什么、怎么说、不能碰什么”。写稿时叠加：通用层定流程与底线，行业层定口径与打法，类型层定结构与模板。
 
+先看 [platform-matrix.md](platform-matrix.md) 做行业 × 平台快配，再进具体行业卡。
+
 ## 行业卡模板
 
 ```markdown
@@ -57,3 +59,4 @@
 - [skincare-beauty.md](skincare-beauty.md) — 护肤洗护
 - [fmcg.md](fmcg.md) — 快消
 - [functional-textile.md](functional-textile.md) — 功能性服装 / 家纺
+- [platform-matrix.md](platform-matrix.md) — 行业 × 平台快查矩阵

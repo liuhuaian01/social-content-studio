@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.11.0"
+  version: "2.12.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -474,6 +474,7 @@ Hook **必须两件套**：
 - [scope.md](scope.md) — 行业 / 内容类型 / 能力覆盖边界（先读）
 - [quality/README.md](quality/README.md) — 质量门（去 AI 味 / 评分 / 合规）
 - [industries/README.md](industries/README.md) — 行业卡（术语、敏感词、常见打法）
+- [industries/platform-matrix.md](industries/platform-matrix.md) — 行业 × 平台快查矩阵
 - [formats/README.md](formats/README.md) — 类型卡（品牌 / 产品 / 解析 / 口播 / 图文文章）
 - [templates/README.md](templates/README.md) — 交付模板（脚本 / 种草 / 解析 / 图文 / 新闻稿）
 - [thinking/README.md](thinking/README.md) — 思维工具（品牌 / 产品 / 受众 / 内容策略）

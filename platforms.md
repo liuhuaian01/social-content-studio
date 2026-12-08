@@ -2,6 +2,8 @@
 
 同一条内容可共用骨架，标题、封面、口吻、CTA、时长按平台改。
 
+行业 × 平台快配见 [industries/platform-matrix.md](industries/platform-matrix.md)。
+
 ## 国内平台
 
 | | 抖音 | 小红书 | 视频号 |
