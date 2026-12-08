@@ -11,7 +11,7 @@
 
 面向抖音、小红书、视频号等平台，为品牌与产品团队提供从策划、文案、口播、脚本到制作脚本的一站式内容能力，覆盖视频与图文、文章、新闻稿。
 
-**版本：** `2.25.0` · **开发者：** 刘淮安 · **许可：** MIT · **兼容：** Cursor · WorkBuddy · Claude Code · Codex · DeepSeek Harness
+**版本：** `2.26.0` · **开发者：** 刘淮安 · **许可：** MIT · **兼容：** Cursor · WorkBuddy · Claude Code · Codex · DeepSeek Harness
 
 ---
 
@@ -103,6 +103,8 @@ social-content-studio/
 ## 开源与共建
 
 本 Skill 开源，欢迎开发者一起共建：补充行业卡、类型卡、模板与案例，直接提 Issue 或 PR。
+
+贡献规范见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 > 案例库（`cases/`）是作者整理的可复用方法论，仅作内部参考与二次创作；未经授权，禁止单独打包、转售，或用于训练 / 蒸馏其他 AI 产品。引用请保留来源与作者。
 
