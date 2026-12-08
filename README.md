@@ -11,7 +11,7 @@
 
 面向抖音、小红书、视频号等平台，为品牌与产品团队提供从策划、文案、口播、脚本到制作脚本的一站式内容能力，覆盖视频与图文、文章、新闻稿。
 
-**版本：** `1.5.0` · **开发者：** 刘淮安 · **许可：** MIT · **兼容：** Cursor · WorkBuddy · Claude Code · Codex · DeepSeek Harness
+**版本：** `1.8.0` · **开发者：** 刘淮安 · **许可：** MIT · **兼容：** Cursor · WorkBuddy · Claude Code · Codex · DeepSeek Harness
 
 ---
 
@@ -88,6 +88,8 @@ social-content-studio/
 ├── templates/          # 交付模板
 ├── cases/              # 结构化案例库
 ├── quality/            # 质量门（去 AI 味 / 评分 / 合规）
+├── thinking/           # 思维工具（品牌 / 产品 / 受众 / 内容策略）
+├── formulas/           # 经验公式（品牌故事 / 攻防 / 解析 / 联名 / 图文 / 新闻稿）
 ├── why-it-moves.md     # 种草 / 打动 · 思维方式
 ├── brand-oral.md       # 品牌旁白口播
 ├── brand-voice.md      # 品牌语体与口径

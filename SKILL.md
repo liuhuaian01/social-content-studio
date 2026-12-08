@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "1.7.0"
+  version: "1.8.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -402,6 +402,8 @@ Hook **必须两件套**：
 - [industries/README.md](industries/README.md) — 行业卡（术语、敏感词、常见打法）
 - [formats/README.md](formats/README.md) — 类型卡（品牌 / 产品 / 解析 / 口播 / 图文文章）
 - [templates/README.md](templates/README.md) — 交付模板（脚本 / 种草 / 解析 / 图文 / 新闻稿）
+- [thinking/README.md](thinking/README.md) — 思维工具（品牌 / 产品 / 受众 / 内容策略）
+- [formulas/README.md](formulas/README.md) — 经验公式（品牌故事 / 攻防 / 解析 / 联名 / 图文 / 新闻稿）
 - [why-it-moves.md](why-it-moves.md) — **种草/打动 · 思维方式与七问**（先于写稿）
 - [account-voice.md](account-voice.md) — **发布账号 × 表达方式**（先于语体）
 - [sop-checklist.md](sop-checklist.md) — 九段细项速查清单（可复制）
