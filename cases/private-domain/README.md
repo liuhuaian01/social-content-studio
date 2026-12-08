@@ -6,6 +6,7 @@
 
 - [01-member-lifecycle.md](01-member-lifecycle.md) — 会员生命周期分层与复购
 - [02-points-growth.md](02-points-growth.md) — 会员积分成长与升级提醒
+- [03-referral-co-creation.md](03-referral-co-creation.md) — 转介绍与共创玩法
 
 ## 使用规则
 
