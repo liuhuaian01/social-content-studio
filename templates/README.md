@@ -27,3 +27,4 @@
 - [content-review-log.md](content-review-log.md) — 内容审核与发布记录
 - [crisis-response.md](crisis-response.md) — 危机应对与内容下架 SOP
 - [social-listening-keywords.md](social-listening-keywords.md) — 舆情监测与关键词预警
+- [brand-response-library.md](brand-response-library.md) — 品牌舆情响应话术库
