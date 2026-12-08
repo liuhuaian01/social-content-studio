@@ -8,6 +8,14 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.17.0] — 2026-12-08
+
+### 真实案例核验与索引
+
+- 新增 `cases/real-world/README.md` 与 `cases/platform-viral/README.md`
+- 统一“公开报道口径、未经品牌官方核验”的引用与更新规则
+- `scope` 路线图增加按清单持续复核公开案例
+
 ## [2.16.0] — 2026-12-08
 
 ### 案例库补全深度选题与多语言
