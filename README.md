@@ -5,13 +5,13 @@
 </p>
 
 <p align="center">
-  <strong>专业的社交媒体内容营销 Skill</strong><br />
-  不同行业、不同内容类型、不同营销场景，一个 Skill 搞定。
+  <strong>专业的社交媒体内容创作 Skill</strong><br />
+  不同行业、不同内容类型、不同创作场景，一个 Skill 搞定。
 </p>
 
-面向抖音、小红书、视频号等平台，为品牌与产品团队提供从策划、文案、口播、脚本到制作脚本的一站式内容能力，覆盖视频与图文、文章、新闻稿。
+面向抖音、小红书、视频号等平台，为品牌与产品团队提供从策划、文案、口播、脚本到制作脚本的一站式内容创作能力，覆盖视频与图文、文章、新闻稿。
 
-**版本：** `2.67.0` · **开发者：** 刘淮安 · **许可：** MIT · **兼容：** Cursor · WorkBuddy · Claude Code · Codex · DeepSeek Harness
+**版本：** `2.68.0` · **开发者：** 刘淮安 · **许可：** MIT · **兼容：** Cursor · WorkBuddy · Claude Code · Codex · DeepSeek Harness
 
 ---
 

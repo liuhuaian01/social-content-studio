@@ -1,7 +1,7 @@
 ---
 name: social-content-studio
 description: >-
-  专业的社交媒体内容营销 Skill：不同行业、不同内容类型、不同营销场景，一个 Skill 搞定。
+  专业的社交媒体内容创作 Skill：不同行业、不同内容类型、不同创作场景，一个 Skill 搞定。
   面向家居家纺、时尚服装、奢侈品、数码科技、互联网、护肤洗护、快消等行业；
   覆盖品牌片、产品片、解析片、口播种草，以及图文、文章、新闻稿；产出可拍可念的文案、口播、脚本与制作脚本。
   按九段 SOP 执行；缺资料必催；先定发布账号再定语体；过程对内、交付对外；禁水文、禁训人。
@@ -13,13 +13,13 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.67.0"
+  version: "2.68.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
 ---
 
-# 专业的社交媒体内容营销 Skill
+# 专业的社交媒体内容创作 Skill
 
 不同行业、不同内容类型、不同营销场景，一个 Skill 搞定。
 
