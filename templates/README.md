@@ -33,3 +33,4 @@
 - [sentiment-knowledge-base.md](sentiment-knowledge-base.md) — 舆情知识库与问答机器人话术
 - [customer-service-training-qa.md](customer-service-training-qa.md) — 客服培训与质检清单
 - [customer-service-scorecard.md](customer-service-scorecard.md) — 客服质量评分卡
+- [customer-service-sampling-review.md](customer-service-sampling-review.md) — 客服质检抽样与复盘
