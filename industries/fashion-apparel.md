@@ -71,4 +71,4 @@
 
 ## 案例索引
 
-`cases/industry-matrix/fashion-apparel-*`（Phase 4 补充）
+[种草](../cases/industry-matrix/fashion-apparel-seed.md) · [解析](../cases/industry-matrix/fashion-apparel-analysis.md) · [品牌](../cases/industry-matrix/fashion-apparel-brand.md)

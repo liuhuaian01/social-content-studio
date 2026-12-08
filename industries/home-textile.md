@@ -72,4 +72,4 @@
 
 ## 案例索引
 
-`cases/industry-matrix/home-textile-*`（Phase 4 补充）
+[种草](../cases/industry-matrix/home-textile-seed.md) · [解析](../cases/industry-matrix/home-textile-analysis.md) · [品牌](../cases/industry-matrix/home-textile-brand.md)

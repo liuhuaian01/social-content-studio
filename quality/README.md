@@ -14,3 +14,4 @@
 - [de-ai.md](de-ai.md) — AI 味识别、禁用词/句式、改写配方、分类型检查
 - [scorecard.md](scorecard.md) — 10 维 0–5 分评分表 + 分类型阈值
 - [compliance.md](compliance.md) — 广告法、功效词、行业敏感词、海外合规
+- [example-scorecard.md](example-scorecard.md) — 3 条案例实测（2 通过 / 1 不通过 + 修改）

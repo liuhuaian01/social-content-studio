@@ -70,4 +70,4 @@
 
 ## 案例索引
 
-`cases/industry-matrix/skincare-beauty-*`（Phase 4 补充）
+[种草](../cases/industry-matrix/skincare-beauty-seed.md) · [解析](../cases/industry-matrix/skincare-beauty-analysis.md) · [品牌](../cases/industry-matrix/skincare-beauty-brand.md)

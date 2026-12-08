@@ -8,6 +8,14 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.2.0] — 2026-12-08
+
+### 质量门实测与 SOP 接线
+
+- 新增 `quality/example-scorecard.md`：3 条案例实测（2 通过 / 1 不通过 + 修改）
+- SKILL T1/T3/T5 接入 thinking / formulas；系列选题接 content-strategy
+- 行业卡案例索引改为实际链接，清理“Phase 4 补充”
+
 ## [2.1.0] — 2026-12-08
 
 ### SOP 与新类型对齐

@@ -69,4 +69,4 @@
 
 ## 案例索引
 
-`cases/industry-matrix/luxury-*`（Phase 4 补充）
+暂无专属案例；品牌叙事可参考 [fashion-apparel-brand.md](../cases/industry-matrix/fashion-apparel-brand.md)。

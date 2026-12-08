@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.1.0"
+  version: "2.2.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -220,6 +220,8 @@ SOP、任务包编号（T1–T8）、完整项目卡、调研推演、验收勾�
 
 **一条种草只打透 1–2 个卖点（硬规则）：** 最忌讳一股脑把 FAB 全部塞进一条。调研卡可列多条，**本片成稿只选 1 个主卖点，最多再加 1 个辅点**，讲清楚、讲透（场景+感受+一个可信细节）。其余卖点留给系列下一条。对外「本片拍什么」种草默认 ≤2 行。
 
+**系列选题**：用 [thinking/content-strategy.md](thinking/content-strategy.md) 的内容支柱 + 5 条选题矩阵，不要五条都是卖点。
+
 **材质讲解（独立片型，勿与种草混判）：** 一条片子**只围一种材质**（如美利奴、亚麻、天丝）讲透「它是什么、凭什么好、用在产品里意味着什么」。允许比种草更多的材质属性与知识节点，但仍是**单材质深挖**，不是把整份 FAB 所有卖点巡展一遍。结构参考既有成片（见 [examples.md](examples.md) 材质讲解）。与种草区别：种草讲生活结果；材质讲解讲材料认知与信任。
 
 调性美学片额外目标：以**风格、生活方式、调性**为导向（参考既有「慢生活/松弛」类成片）；整体调性与镜头美感优先；讲美学、生活价值观、理念主张，并与产品点自然契合；可含开发故事；大量空镜；人物兼模特做美感交互。勿写成种草卖点巡展或材质科普。细则见 [tonal-aesthetic.md](tonal-aesthetic.md)。
@@ -267,6 +269,8 @@ SOP、任务包编号（T1–T8）、完整项目卡、调研推演、验收勾�
 | 证据/信任 | 实测、对比、前后变化、口碑、资质（有则用） |
 | 禁忌 | 功效红线、竞品名、敏感词、品牌规范 |
 
+**先想再写**：用 [thinking/product-marketing.md](thinking/product-marketing.md)（JTBD / 异议 / 攻防）与 [thinking/audience-insight.md](thinking/audience-insight.md)（人群 / 场景 / 痛点）过一遍；品牌项目加 [thinking/brand-strategy.md](thinking/brand-strategy.md)。
+
 ### T2 片型话术边界
 
 | 片型 | 语气与结构 |
@@ -307,6 +311,8 @@ SOP、任务包编号（T1–T8）、完整项目卡、调研推演、验收勾�
 
 只选 1–2 个契合点深挖。见 [tonal-aesthetic.md](tonal-aesthetic.md)。
 
+**需要现成结构时**：品牌故事 / 攻防 / 解析 / 联名 / 图文 / 新闻稿分别见 [formulas/](formulas/) 对应公式；公式是起手式，不是唯一答案。
+
 ### T4 Hook 与完播
 
 Hook **必须两件套**：
@@ -329,6 +335,8 @@ Hook **必须两件套**：
 - **图文文章**：图文/文章/新闻稿全文 → 配图/标题 → 平台适配  
 
 平台见 [platforms.md](platforms.md)；调性见 [tonal-aesthetic.md](tonal-aesthetic.md)；品牌旁白见 [brand-oral.md](brand-oral.md)。
+
+按 [formulas/](formulas/) 对应公式起稿，再用 [formats/](formats/) 类型卡校验结构。
 
 ---
 

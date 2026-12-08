@@ -69,4 +69,4 @@
 
 ## 案例索引
 
-`cases/industry-matrix/functional-textile-*`（Phase 4 补充）
+暂无专属案例；材质/实测可参考 [home-textile-analysis.md](../cases/industry-matrix/home-textile-analysis.md) 与 [digital-tech-analysis.md](../cases/industry-matrix/digital-tech-analysis.md)。

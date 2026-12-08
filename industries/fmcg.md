@@ -70,4 +70,4 @@
 
 ## 案例索引
 
-`cases/industry-matrix/fmcg-*`（Phase 4 补充）
+[种草](../cases/industry-matrix/fmcg-seed.md) · [解析](../cases/industry-matrix/fmcg-analysis.md) · [品牌](../cases/industry-matrix/fmcg-brand.md)

@@ -70,4 +70,4 @@
 
 ## 案例索引
 
-`cases/industry-matrix/digital-tech-*`（Phase 4 补充）
+[种草](../cases/industry-matrix/digital-tech-seed.md) · [解析](../cases/industry-matrix/digital-tech-analysis.md) · [品牌](../cases/industry-matrix/digital-tech-brand.md)
