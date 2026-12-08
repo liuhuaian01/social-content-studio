@@ -26,3 +26,4 @@
 - [content-review-release.md](content-review-release.md) — 内容审核与分级发布 SOP
 - [content-review-log.md](content-review-log.md) — 内容审核与发布记录
 - [crisis-response.md](crisis-response.md) — 危机应对与内容下架 SOP
+- [social-listening-keywords.md](social-listening-keywords.md) — 舆情监测与关键词预警
