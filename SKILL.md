@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "1.5.0"
+  version: "1.6.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -35,6 +35,10 @@ user-invocable: true
 - 版本写在 `VERSION` 与 `metadata.version`；发版同步 `CHANGELOG.md` 与 Git tag（如 `v1.5.0`）。
 - 用户问“有没有新版”时：对比 GitHub 最新 tag 与本地版本，提示用 `npx skills update social-content-studio` 或 `git pull` 原地更新。
 - 禁止重复安装出新目录；旧名 `social-product-video` 的目录应先删除再迁移。
+
+### 质量门（硬规则）
+
+对外交付前必须过三道检查（默认只对内）：[de-ai.md](quality/de-ai.md) 去 AI 味 → [scorecard.md](quality/scorecard.md) 评分过阈值 → [compliance.md](quality/compliance.md) 合规扫描。任一项不过 → 回对应段修改，不交付。
 
 ### 发布账号先定（硬规则）
 
@@ -376,6 +380,7 @@ Hook **必须两件套**：
 - [ ] 旁白规范通过；不复述画面；不踩友工艺；不讲工艺实现流水账
 - [ ] **对外稿已去掉过程材料**（无 T 编号、无验收打勾墙、无方法论复述）
 - [ ] 标题封面 CTA 已适配；广告法/禁忌句已妥当标注
+- [ ] 质量门通过：去 AI 味 / 评分阈值 / 合规扫描（见 [quality/README.md](quality/README.md)）
 
 全部通过 → 第 9 段。
 
@@ -393,6 +398,7 @@ Hook **必须两件套**：
 ## 附加资源
 
 - [scope.md](scope.md) — 行业 / 内容类型 / 能力覆盖边界（先读）
+- [quality/README.md](quality/README.md) — 质量门（去 AI 味 / 评分 / 合规）
 - [industries/README.md](industries/README.md) — 行业卡（术语、敏感词、常见打法）
 - [formats/README.md](formats/README.md) — 类型卡（品牌 / 产品 / 解析 / 口播 / 图文文章）
 - [templates/README.md](templates/README.md) — 交付模板（脚本 / 种草 / 解析 / 图文 / 新闻稿）
