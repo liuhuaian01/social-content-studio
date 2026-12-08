@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.10.0"
+  version: "2.10.1"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -98,7 +98,7 @@ user-invocable: true
 3. 痛点：没它之前，用户具体烦在哪。
 4. 使用场景：什么时间、什么地点、什么状态会用到它。
 
-这四点清楚后，文案和策划会更精准、更打动人、更易引发共鸣；再据此定卖点、主张和话术，不要跳过这些直接写文案。见 [thinking/product-marketing.md](thinking/product-marketing.md)、[thinking/audience-insight.md](thinking/audience-insight.md)。
+这里的「场景」一律指**使用场景**，不是平台 / 片型 / 账号等营销场景。这四点清楚后，文案和策划会更精准、更打动人、更易引发共鸣；再据此定卖点、主张和话术，不要跳过这些直接写文案。见 [thinking/product-marketing.md](thinking/product-marketing.md)、[thinking/audience-insight.md](thinking/audience-insight.md)。
 
 ### 产品 × 人 · 怎么想（硬规则）
 
