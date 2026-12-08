@@ -5,6 +5,7 @@
 ## 模板清单
 
 - [video-script.md](video-script.md) — 通用视频脚本 / 分镜（品牌 / 产品 / 解析 / 口播）
+- [production-script.md](production-script.md) — 制作脚本（制作级镜头表 / 声音 / 包装 / 交付）
 - [seed.md](seed.md) — 产品种草
 - [analysis.md](analysis.md) — 产品解析（设计理念 / 设计风格 / 色彩 / 材质 / 美学）
 - [graphic.md](graphic.md) — 社媒图文 / 发布文案
