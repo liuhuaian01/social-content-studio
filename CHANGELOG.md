@@ -8,6 +8,12 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.20.1] — 2026-12-08
+
+### 直播切片入口
+
+- `SKILL` 的类型卡表与附加资源补 `formats/live-stream.md` 入口
+
 ## [2.20.0] — 2026-12-08
 
 ### 直播切片类型卡与案例

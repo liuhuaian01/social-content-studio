@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.20.0"
+  version: "2.20.1"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -339,6 +339,7 @@ SOP、任务包编号（T1–T8）、完整项目卡、调研推演、验收勾�
 | 解析族 | 解析旁白；讲“为什么这么设计”；理念/风格/色彩/材质/美学；见 [formats/analysis.md](formats/analysis.md) |
 | 口播族 | 品牌旁白/产品口播/材质讲解；按账号定语体；见 [formats/oral.md](formats/oral.md) |
 | 图文文章 | 图文/文章/新闻稿；按平台与目的定结构；见 [formats/graphic-article.md](formats/graphic-article.md) |
+| 直播切片 | 高光/答疑/卖点/演示；保留直播感但独立成立；见 [formats/live-stream.md](formats/live-stream.md) |
 
 制作约束落地：平台、时长、出镜人数与职能（讲解 vs 模特）、BGM/字幕、CTA 类型。调性片还要：情绪板关键词、是否含开发故事、空镜占比预期。
 
@@ -476,6 +477,7 @@ Hook **必须两件套**：
 - [industries/README.md](industries/README.md) — 行业卡（术语、敏感词、常见打法）
 - [industries/platform-matrix.md](industries/platform-matrix.md) — 行业 × 平台快查矩阵
 - [formats/README.md](formats/README.md) — 类型卡（品牌 / 产品 / 解析 / 口播 / 图文文章）
+- [formats/live-stream.md](formats/live-stream.md) — 直播切片类型卡
 - [templates/README.md](templates/README.md) — 交付模板（脚本 / 种草 / 解析 / 图文 / 新闻稿）
 - [thinking/README.md](thinking/README.md) — 思维工具（品牌 / 产品 / 受众 / 内容策略）
 - [formulas/README.md](formulas/README.md) — 经验公式（品牌故事 / 攻防 / 解析 / 联名 / 图文 / 新闻稿）
