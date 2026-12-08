@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.40.0] — 2026-12-08
+
+### 危机应对与内容下架 SOP
+
+- 新增 `templates/crisis-response.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.39.0] — 2026-12-08
 
 ### 内容审核与发布记录
