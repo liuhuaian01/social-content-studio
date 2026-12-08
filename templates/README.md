@@ -51,3 +51,4 @@
 - [customer-service-third-party-data.md](customer-service-third-party-data.md) — 客服自动化第三方数据处理
 - [customer-service-data-breach-response.md](customer-service-data-breach-response.md) — 客服自动化数据泄露响应
 - [customer-service-data-recovery-drill.md](customer-service-data-recovery-drill.md) — 客服自动化数据恢复演练
+- [customer-service-business-continuity.md](customer-service-business-continuity.md) — 客服自动化业务连续性计划
