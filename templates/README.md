@@ -24,3 +24,4 @@
 - [asset-rights.md](asset-rights.md) — 内容权限与素材授权
 - [content-safety-copyright.md](content-safety-copyright.md) — 内容安全与版权风险
 - [content-review-release.md](content-review-release.md) — 内容审核与分级发布 SOP
+- [content-review-log.md](content-review-log.md) — 内容审核与发布记录
