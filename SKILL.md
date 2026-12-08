@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.37.0"
+  version: "2.38.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
