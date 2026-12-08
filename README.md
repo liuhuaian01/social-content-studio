@@ -11,7 +11,7 @@
 
 面向抖音、小红书、视频号等平台，为品牌与产品团队提供从策划、文案、口播、脚本到制作脚本的一站式内容能力，覆盖视频与图文、文章、新闻稿。
 
-**版本：** `2.42.0` · **开发者：** 刘淮安 · **许可：** MIT · **兼容：** Cursor · WorkBuddy · Claude Code · Codex · DeepSeek Harness
+**版本：** `2.43.0` · **开发者：** 刘淮安 · **许可：** MIT · **兼容：** Cursor · WorkBuddy · Claude Code · Codex · DeepSeek Harness
 
 ---
 

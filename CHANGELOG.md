@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.43.0] — 2026-12-08
+
+### 跨平台舆情响应联动 SOP
+
+- 新增 `templates/cross-platform-response.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.42.0] — 2026-12-08
 
 ### 品牌舆情响应话术库
