@@ -1,0 +1,11 @@
+# 交付模板
+
+> 配合类型卡使用：先选类型卡定结构，再用对应模板落稿。模板是骨架，不是标准答案。
+
+## 模板清单
+
+- [video-script.md](video-script.md) — 通用视频脚本 / 分镜（品牌 / 产品 / 解析 / 口播）
+- [seed.md](seed.md) — 产品种草
+- [analysis.md](analysis.md) — 产品解析（设计理念 / 设计风格 / 色彩 / 材质 / 美学）
+- [graphic.md](graphic.md) — 社媒图文 / 发布文案
+- [news-release.md](news-release.md) — 品牌短新闻稿 / 产品发布稿
