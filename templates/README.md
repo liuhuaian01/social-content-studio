@@ -44,3 +44,4 @@
 - [customer-service-automation-triggers.md](customer-service-automation-triggers.md) — 客服流程自动化触发清单
 - [customer-service-automation-test-cases.md](customer-service-automation-test-cases.md) — 客服自动化测试用例
 - [customer-service-automation-monitoring.md](customer-service-automation-monitoring.md) — 客服自动化监控与告警
+- [customer-service-automation-runbook.md](customer-service-automation-runbook.md) — 客服自动化运行手册
