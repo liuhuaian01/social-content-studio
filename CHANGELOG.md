@@ -8,6 +8,14 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.16.0] — 2026-12-08
+
+### 案例库补全深度选题与多语言
+
+- 新增 `cases/deep-topic/01-style-cycle.md`：现象切入 + 时间线完整案例
+- 新增 `cases/localization/01-en-home.md`：中文床品广告到美式英语的 transcreation 案例
+- `cases/README` 与 `scope` 路线图同步
+
 ## [2.15.0] — 2026-12-08
 
 ### 案例库补全调性美学与产品攻防
