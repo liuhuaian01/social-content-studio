@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.7.1"
+  version: "2.8.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -76,6 +76,16 @@ user-invocable: true
 | 品牌官方号 | 品牌旁白腔（「它」、价值收口、可品牌句） |
 | 个人号 | 种草聊天腔（「我」、体验与判断、软收） |
 | 店长号 / 品牌人设号 | 偏聊天腔，品牌信息可控嵌入；须标「人设偏哪边」 |
+
+### 第一性原理（硬规则）
+
+写任何内容前，先回答三问，再动手：
+
+1. 到底要解决什么问题（用户为什么需要这条内容）？
+2. 要表达什么（一句话主线 / 主张）？
+3. 要传递什么（观众带走哪一句 / 哪个行动）？
+
+三问答不清 → 先回去对齐，不写终稿。写完后回到三问自查，偏了就砍掉；详细怎么想见 [why-it-moves.md](why-it-moves.md)。
 
 ### 产品 × 人 · 怎么想（硬规则）
 
