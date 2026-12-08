@@ -1,7 +1,7 @@
 # 卖点 → 消费者语言
 
 > **轨：种草聊天腔。** 默认服务 **个人号**（达人/主理人视角）。  
-> 若发布账号是**品牌官方号**，或要书面「它」主语、金太阳/羊绒纪定稿语体 → 改走 [account-voice.md](account-voice.md) → [brand-oral.md](brand-oral.md) / [brand-voice.md](brand-voice.md)，不要把品牌号稿写成「你懂吧」直播腔。
+> 若发布账号是**品牌官方号**，或要书面「它」主语、品牌/系列定稿语体 → 改走 [account-voice.md](account-voice.md) → [brand-oral.md](brand-oral.md) / [brand-voice.md](brand-voice.md)，不要把品牌号稿写成「你懂吧」直播腔。
 
 ## 原则
 

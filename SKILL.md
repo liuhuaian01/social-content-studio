@@ -386,7 +386,7 @@ Hook **必须两件套**：
 - [consumer-language.md](consumer-language.md) — 卖点翻译与种草雷区（聊天腔）
 - [brand-oral.md](brand-oral.md) — 品牌旁白腔、八段骨架、收尾层级
 - [brand-oral-mistakes.md](brand-oral-mistakes.md) — 十一条实踩错误（含原句）
-- [brand-voice.md](brand-voice.md) — 金太阳/羊绒纪语体、广告法、定稿范例
+- [brand-voice.md](brand-voice.md) — 品牌/系列语体、广告法、定稿范例
 - [tonal-aesthetic.md](tonal-aesthetic.md) — 调性美学片（人文/生活方式/空镜/模特）
 - [hooks-and-retention.md](hooks-and-retention.md) — Hook、旁白×镜头与完播结构
 - [viral-formulas.md](viral-formulas.md) — 爆款三拍、承诺兑现、反差钩子、数据水位
