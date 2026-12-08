@@ -69,4 +69,4 @@ App、SaaS、平台、社区、工具。
 
 ## 案例索引
 
-暂无专属案例；参数/体验可参考 [digital-tech-analysis.md](../cases/industry-matrix/digital-tech-analysis.md)。
+[种草](../cases/industry-matrix/internet-seed.md) · [解析](../cases/industry-matrix/internet-analysis.md) · [品牌](../cases/industry-matrix/internet-brand.md)

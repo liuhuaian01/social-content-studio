@@ -8,7 +8,7 @@
 - [seed/](seed/) — 产品种草
 - [material/](material/) — 材质讲解
 - [brand/](brand/) — 品牌广告 / 宣传片
-- [industry-matrix/](industry-matrix/) — 5 行业 × 3 类型案例矩阵（种草 / 解析 / 品牌）
+- [industry-matrix/](industry-matrix/) — 8 行业 × 3 类型案例矩阵（种草 / 解析 / 品牌）
 - [brand-story/](brand-story/) — 品牌故事
 - [collaboration-event/](collaboration-event/) — 联名 / 事件
 - [graphic/](graphic/) — 图文

@@ -69,4 +69,4 @@
 
 ## 案例索引
 
-暂无专属案例；品牌叙事可参考 [fashion-apparel-brand.md](../cases/industry-matrix/fashion-apparel-brand.md)。
+[种草](../cases/industry-matrix/luxury-seed.md) · [解析](../cases/industry-matrix/luxury-analysis.md) · [品牌](../cases/industry-matrix/luxury-brand.md)
