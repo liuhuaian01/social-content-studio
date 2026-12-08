@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.8.1"
+  version: "2.9.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -88,6 +88,17 @@ user-invocable: true
 - 要传递什么？
 
 也可以换成“用户为什么在意这件事”“如果没有这条内容会怎样”等问法。原则是抓住本质，再落表达；偏了就回本质重想。详见 [why-it-moves.md](why-it-moves.md)。
+
+### 品牌 / 产品策划四要素（硬规则）
+
+做品牌 / 产品策划时，至少想清四点，缺一不可：
+
+1. 市场：在什么赛道、什么竞争格局，跟谁比。
+2. 人群：谁买、谁用、谁影响决策。
+3. 痛点：没它之前，用户具体烦在哪。
+4. 场景：什么时间、什么地点、什么状态会想起它。
+
+四点清楚后，再定卖点、主张和话术；不要跳过这些直接写文案。见 [thinking/product-marketing.md](thinking/product-marketing.md)、[thinking/audience-insight.md](thinking/audience-insight.md)。
 
 ### 产品 × 人 · 怎么想（硬规则）
 
@@ -310,6 +321,7 @@ SOP、任务包编号（T1–T8）、完整项目卡、调研推演、验收勾�
 | 维度 | 写清什么 |
 |------|----------|
 | 产品是什么 | 品类、形态、价格带、与竞品差异一句话 |
+| 市场 / 人群 | 赛道与竞争格局；谁买 / 谁用 / 谁影响决策 |
 | 核心卖点 | 调研可列最多 3 条；**本片只深挖 1–2 条**（种草硬规则） |
 | 使用场景 | 谁、情境、触发时机 |
 | 用户痛点 | 没用它之前的麻烦、焦虑、浪费、尴尬 |
