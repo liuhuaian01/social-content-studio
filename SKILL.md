@@ -12,6 +12,7 @@ whenToUse: >-
   要五条选题或系列策划；或反馈文案水文、假大空、卖货说明书感、AI 味、捧高踩低时使用。
 license: MIT
 metadata:
+  author: 刘淮安
   version: "1.5.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
