@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.31.0] — 2026-12-08
+
+### 内容归因模板与公开案例复核台账
+
+- 新增 `templates/content-attribution.md`：统一数据漏斗、归因与下一版改法
+- `cases/real-world/README.md` 增加复核状态表，公开案例统一标 `待复核`
+
 ## [2.30.0] — 2026-12-08
 
 ### 详情页 A/B 与线下活动复盘

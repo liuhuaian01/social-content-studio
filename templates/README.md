@@ -16,3 +16,4 @@
 - [ecommerce-ab.md](ecommerce-ab.md) — 电商详情页 A/B 结构
 - [offline-event.md](offline-event.md) — 线下活动传播
 - [offline-event-review.md](offline-event-review.md) — 线下活动复盘
+- [content-attribution.md](content-attribution.md) — 内容归因与复盘统一模板
