@@ -5,7 +5,10 @@
 ## 分类
 
 - [product-style-preview/](product-style-preview/) — 产品设计风格类解析预告短视频（品牌旁白口播的子类型）
-- 后续可加：口播种草 / 材质讲解 / 调性美学 / 广告宣传片
+- [seed/](seed/) — 产品种草
+- [material/](material/) — 材质讲解
+- [brand/](brand/) — 品牌广告 / 宣传片
+- 后续可加：调性美学 / 品牌故事 / 产品攻防点
 
 ## 单条案例模板
 
