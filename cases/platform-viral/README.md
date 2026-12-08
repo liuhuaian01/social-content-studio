@@ -10,6 +10,7 @@
 - [04-tiktok-challenge.md](04-tiktok-challenge.md) — TikTok 品牌挑战赛
 - [05-instagram-community.md](05-instagram-community.md) — Instagram 社区共创
 - [06-youtube-shorts-howto.md](06-youtube-shorts-howto.md) — YouTube Shorts 教程型结构
+- [07-live-stream-clip.md](07-live-stream-clip.md) — 直播切片结构
 
 ## 使用要点
 

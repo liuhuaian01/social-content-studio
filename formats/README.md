@@ -27,3 +27,4 @@
 - [analysis.md](analysis.md) — 解析族（设计理念 / 设计风格 / 色彩 / 材质 / 美学）
 - [oral.md](oral.md) — 口播族（品牌旁白 / 产品口播 / 材质讲解）
 - [graphic-article.md](graphic-article.md) — 图文 / 文章 / 新闻稿（配套）
+- [live-stream.md](live-stream.md) — 直播切片（高光 / 答疑 / 卖点 / 演示）

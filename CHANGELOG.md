@@ -8,6 +8,14 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.20.0] — 2026-12-08
+
+### 直播切片类型卡与案例
+
+- 新增 `formats/live-stream.md`：直播高光 / 答疑 / 卖点 / 演示切片结构
+- 新增 `cases/platform-viral/07-live-stream-clip.md`
+- `formats/README`、`cases/platform-viral/README`、`scope` 同步
+
 ## [2.19.0] — 2026-12-08
 
 ### 平台爆款覆盖到六平台
