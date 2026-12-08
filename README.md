@@ -11,7 +11,7 @@
 
 面向抖音、小红书、视频号等平台，为品牌与产品团队提供从策划、文案、口播、脚本到制作脚本的一站式内容能力，覆盖视频与图文、文章、新闻稿。
 
-**版本：** `2.13.0` · **开发者：** 刘淮安 · **许可：** MIT · **兼容：** Cursor · WorkBuddy · Claude Code · Codex · DeepSeek Harness
+**版本：** `2.14.0` · **开发者：** 刘淮安 · **许可：** MIT · **兼容：** Cursor · WorkBuddy · Claude Code · Codex · DeepSeek Harness
 
 ---
 
@@ -85,6 +85,7 @@ cd <你的 skill 目录>/social-content-studio && git pull
 social-content-studio/
 ├── SKILL.md            # 入口 + 九段 SOP + 硬规则
 ├── scope.md            # 覆盖领域 / 内容类型 / 能力边界
+├── localization.md     # 海外多语言改写与合规
 ├── industries/         # 行业卡
 ├── formats/            # 类型卡
 ├── templates/          # 交付模板

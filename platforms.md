@@ -4,6 +4,8 @@
 
 行业 × 平台快配见 [industries/platform-matrix.md](industries/platform-matrix.md)。
 
+海外多语言改写见 [localization.md](localization.md)。
+
 ## 国内平台
 
 | | 抖音 | 小红书 | 视频号 |

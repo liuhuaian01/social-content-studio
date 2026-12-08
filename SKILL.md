@@ -13,7 +13,7 @@ whenToUse: >-
 license: MIT
 metadata:
   author: 刘淮安
-  version: "2.13.0"
+  version: "2.14.0"
   icon: "./assets/icon.png"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
 user-invocable: true
@@ -64,7 +64,7 @@ user-invocable: true
 
 - 国内平台（抖音 / 小红书 / 视频号）→ 中文；海外平台（TikTok / Instagram / YouTube Shorts）→ 英文。
 - 不强制双语对照；用户要双语时再出对照版。
-- 平台差异与海外合规见 [platforms.md](platforms.md)。
+- 海外默认英文；多语言先做改写式本地化，非母语输出须本地复核。平台差异与海外合规见 [platforms.md](platforms.md)、[localization.md](localization.md)。
 
 ### 发布账号先定（硬规则）
 
@@ -491,6 +491,7 @@ Hook **必须两件套**：
 - [viral-formulas.md](viral-formulas.md) — 爆款三拍、承诺兑现、反差钩子、数据水位
 - [references-external.md](references-external.md) — 外部调研与取舍
 - [platforms.md](platforms.md) — 国内 + 海外平台差异
+- [localization.md](localization.md) — 海外多语言改写与合规
 - [examples.md](examples.md) — 广告 / 种草 / 材质 / 调性对照示例
 - [cases/README.md](cases/README.md) — 结构化案例库（按片型，含模板与通用经验）
 - [delivery.md](delivery.md) — 对外交付 vs 对内过程
