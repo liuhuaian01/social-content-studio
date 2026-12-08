@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.53.0] — 2026-12-08
+
+### 客服数据看板
+
+- 新增 `templates/customer-service-dashboard.md`
+- `templates/README` 与 `scope` 路线图同步
+
 ## [2.52.0] — 2026-12-08
 
 ### 客服知识库数据词典
