@@ -393,4 +393,5 @@ Hook **必须两件套**：
 - [references-external.md](references-external.md) — 外部调研与取舍
 - [platforms.md](platforms.md) — 抖音 / 小红书 / 视频号差异
 - [examples.md](examples.md) — 广告 / 种草 / 材质 / 调性对照示例
+- [case-study-2027aw.md](case-study-2027aw.md) — 品牌旁白系列预告 · 案例复盘与可复用经验
 - [delivery.md](delivery.md) — 对外交付 vs 对内过程
