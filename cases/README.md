@@ -8,6 +8,7 @@
 - [seed/](seed/) — 产品种草
 - [material/](material/) — 材质讲解
 - [brand/](brand/) — 品牌广告 / 宣传片
+- [industry-matrix/](industry-matrix/) — 5 行业 × 3 类型案例矩阵（种草 / 解析 / 品牌）
 - 后续可加：调性美学 / 品牌故事 / 产品攻防点
 
 ## 单条案例模板
