@@ -5,6 +5,7 @@
 ## 案例索引
 
 - [01-member-lifecycle.md](01-member-lifecycle.md) — 会员生命周期分层与复购
+- [02-points-growth.md](02-points-growth.md) — 会员积分成长与升级提醒
 
 ## 使用规则
 

@@ -8,6 +8,13 @@
 
 版本号写在 `SKILL.md` frontmatter 的 `metadata.version`；发版时同步本文件与 Git tag（如 `v1.0.0`）。
 
+## [2.24.0] — 2026-12-08
+
+### 会员积分成长案例
+
+- 新增 `cases/private-domain/02-points-growth.md`
+- `cases/private-domain/README` 与 `scope` 路线图同步
+
 ## [2.23.0] — 2026-12-08
 
 ### 会员生命周期案例
