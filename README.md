@@ -6,7 +6,7 @@
 
 面向抖音、小红书、视频号等平台的**多行业社交媒体内容营销** Agent Skill：覆盖品牌 / 产品 / 解析 / 口播 / 图文 / 文章 / 新闻稿，产出可拍可念的文案、口播、脚本与制作脚本。完整覆盖见 [scope.md](scope.md)。
 
-**版本：** `1.4.0`（见 `CHANGELOG.md`） · **开发者：** 刘淮安  
+**版本：** `1.5.0`（见 `CHANGELOG.md`） · **开发者：** 刘淮安  
 
 **兼容：** Cursor · WorkBuddy · Claude Code · Codex · **DeepSeek Harness**（`.dsh/skills` / `.agents/skills`）
 
