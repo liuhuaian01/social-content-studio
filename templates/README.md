@@ -13,4 +13,6 @@
 - [live-stream-review.md](live-stream-review.md) — 店铺直播复盘
 - [private-domain.md](private-domain.md) — 私域 / 会员内容
 - [ecommerce-detail.md](ecommerce-detail.md) — 电商详情页
+- [ecommerce-ab.md](ecommerce-ab.md) — 电商详情页 A/B 结构
 - [offline-event.md](offline-event.md) — 线下活动传播
+- [offline-event-review.md](offline-event-review.md) — 线下活动复盘
