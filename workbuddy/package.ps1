@@ -2,10 +2,11 @@ $ErrorActionPreference = 'Stop'
 
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $version = (Get-Content -LiteralPath (Join-Path $root 'VERSION')).Trim()
+$skillName = 'social-content-studio-liuhuaian'
 $dist = Join-Path $root 'dist-workbuddy'
 $stage = Join-Path $dist 'social-content-studio'
 $refs = Join-Path $stage 'references'
-$zip = Join-Path $dist "social-content-studio-v$version-workbuddy.zip"
+$zip = Join-Path $dist "$skillName-v$version-workbuddy.zip"
 
 if (Test-Path -LiteralPath $stage) {
     Remove-Item -LiteralPath $stage -Recurse -Force
@@ -70,7 +71,7 @@ $body = Convert-Links $m.Groups[1].Value
 
 $frontmatter = @"
 ---
-name: social-content-studio
+name: $skillName
 display_name: 社交媒体内容创作
 display_name_en: Social Content Studio
 description: 面向品牌与产品团队的社交媒体内容创作 Skill，覆盖文案、口播、脚本、分镜、制作脚本和平台适配。
