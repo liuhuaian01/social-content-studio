@@ -12,24 +12,53 @@ if (Test-Path -LiteralPath $stage) {
 }
 New-Item -ItemType Directory -Path $refs -Force | Out-Null
 
-# 内容创作模板保持顶层 templates/，其余 Markdown 支持文档放入 references/
+# templates/ 保持为二级目录；其余 Markdown 全部拍平放进 references/
 Copy-Item -LiteralPath (Join-Path $root 'templates') -Destination $stage -Recurse -Force
 
-$excludedDirs = @('.git', 'dist-workbuddy', 'workbuddy')
+$linkMap = @{}
+$items = @()
 $allFiles = Get-ChildItem -LiteralPath $root -Recurse -File
 foreach ($file in $allFiles) {
-    $relative = $file.FullName.Substring($root.Length).TrimStart('\', '/')
-    $relative = $relative -replace '\\', '/'
-    if ($relative -eq 'SKILL.md' -or $relative.StartsWith('templates/')) { continue }
+    if ($file.Extension -ne '.md') { continue }
+    $relative = $file.FullName.Substring($root.Length).TrimStart('\', '/').Replace('\', '/')
+    if ($relative -eq 'SKILL.md' -or $relative -eq 'VERSION') { continue }
+    if ($relative.StartsWith('templates/')) { continue }
     if ($relative.StartsWith('workbuddy/') -or $relative.StartsWith('dist-workbuddy/')) { continue }
-    if ($relative -eq 'VERSION') { continue }
     if ($relative.StartsWith('agents/') -or $relative.StartsWith('assets/')) { continue }
-    $target = Join-Path $refs ($relative -replace '/', '\')
-    $targetDir = Split-Path -Parent $target
-    if (-not (Test-Path -LiteralPath $targetDir)) {
-        New-Item -ItemType Directory -Path $targetDir -Force | Out-Null
-    }
-    Copy-Item -LiteralPath $file.FullName -Destination $target -Force
+
+    $flat = $relative -replace '/', '--'
+    $linkMap[$relative] = $flat
+    $items += [pscustomobject]@{ Source = $file.FullName; Rel = $relative; Flat = $flat }
+}
+
+function Convert-Links {
+    param([string]$Text)
+    return [regex]::Replace($Text, '\]\(([^)]+)\)', {
+        param($match)
+        $target = $match.Groups[1].Value.Trim()
+        if ($target -match '^(https?:|mailto:|#|@)') {
+            return $match.Value
+        }
+        $clean = $target -replace '#.*$', ''
+        if ($clean -eq 'SKILL.md' -or $clean -eq '../SKILL.md') {
+            return '](@references/SKILL.md)'
+        }
+        if ($clean.EndsWith('/')) {
+            $candidate = $clean + 'README.md'
+            if ($linkMap.ContainsKey($candidate)) {
+                return '](@references/' + $linkMap[$candidate] + ')'
+            }
+            return $match.Value
+        }
+        if ($linkMap.ContainsKey($clean)) {
+            return '](@references/' + $linkMap[$clean] + ')'
+        }
+        return $match.Value
+    })
+}
+
+foreach ($item in $items) {
+    Copy-Item -LiteralPath $item.Source -Destination (Join-Path $refs $item.Flat) -Force
 }
 
 $sourceSkill = Get-Content -Raw -LiteralPath (Join-Path $root 'SKILL.md')
@@ -37,21 +66,7 @@ $m = [regex]::Match($sourceSkill, '(?s)^---\r?\n.*?\r?\n---\r?\n(.*)$')
 if (-not $m.Success) {
     throw 'Unable to locate SKILL.md frontmatter'
 }
-$body = $m.Groups[1].Value
-
-# 把相对链接改写到 references/ 下的对应文档
-$body = [regex]::Replace($body, '\]\(([^)]+)\)', {
-    param($match)
-    $target = $match.Groups[1].Value
-    if ($target -match '^(https?:|mailto:|#|/)') {
-        return $match.Value
-    }
-    $clean = $target -replace '#.*$', ''
-    if ([string]::IsNullOrWhiteSpace($clean)) {
-        return $match.Value
-    }
-    return '](@references/' + $clean + ')'
-})
+$body = Convert-Links $m.Groups[1].Value
 
 $frontmatter = @"
 ---
