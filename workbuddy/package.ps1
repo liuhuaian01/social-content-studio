@@ -94,7 +94,6 @@ $body
 $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 $stageSkill = Join-Path $stage 'SKILL.md'
 [System.IO.File]::WriteAllText($stageSkill, $frontmatter, $utf8NoBom)
-Copy-Item -LiteralPath $stageSkill -Destination (Join-Path $refs 'SKILL.md') -Force
 
 if (Test-Path -LiteralPath $zip) {
     Remove-Item -LiteralPath $zip -Force
